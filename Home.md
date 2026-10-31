@@ -1,3 +1,73 @@
+# Crostini Repair Guide
+
+**Purpose:** Comprehensive diagnostic, backup, and recovery procedures for Chromebook Linux (Crostini) environments.
+
+## Quick Links
+
+| Task | Page | Status |
+|------|------|--------|
+| Run diagnostics | [Diagnostic Tools](Diagnostic-Tools) | Active |
+| Schedule backups | [Backup Automation](Backup-Automation) | Active |
+| Emergency restore | [Emergency Recovery](Emergency-Recovery) | Active |
+| View pipeline stages | [Repair Pipelines](Repair-Pipelines) | Active |
+| Test coverage | [Test Suite Reference](Test-Suite-Reference) | Active |
+| System architecture | [Architecture Overview](Architecture-Overview) | Active |
+
+## Current Status
+
+| Metric | Value | Last Checked |
+|--------|-------|--------------|
+| Repository State | Clean | 2026-10-31 |
+| Dependency Vulnerabilities | 0 blocking | 2026-10-31 |
+| Wiki Pages | 8/8 complete | 2026-10-31 |
+| Pipeline Health | Operational | 2026-10-31 |
+
+## Getting Started
+
+### First-Time Setup
+
+1. Enable Linux on your Chromebook: **Settings → Developers → Linux development environment → Turn On**.
+2. Run initial diagnostics:
+
+   ```bash
+   python3 crostini_master_diagnostic.py
+   ```
+
+3. Create an initial backup snapshot:
+
+   ```bash
+   lxc snapshot penguin initial-setup
+   ```
+
+### Regular Maintenance
+
+| Frequency | Task |
+|-----------|------|
+| Daily | Backup snapshot |
+| Weekly | Run full diagnostics |
+| Monthly | Test restore on a disposable container |
+| Quarterly | Full disaster recovery drill |
+
+## Troubleshooting Index
+
+| Symptom | Start Here |
+|---------|------------|
+| Container won't start | [Emergency Recovery — Level 1](Emergency-Recovery#level-1-recovery-container-restart) |
+| VM crashed | [Emergency Recovery — Level 3](Emergency-Recovery#level-3-recovery-vm-recreate) |
+| No network connectivity | [Diagnostic Tools — Network Probing](Diagnostic-Tools#2-network-probing-utilities) |
+| Disk space critical | [Repair Pipelines — Remediation Actions](Repair-Pipelines#stage-3-remediation-actions) |
+| Backup verification failed | [Backup Automation — Integrity Verification](Backup-Automation#3-integrity-verification) |
+
+## Contributing
+
+**Report issues:** Create an issue in the main repository.  
+**Submit improvements:** Fork → branch → pull request.  
+**Documentation:** Update the corresponding wiki page and commit source changes to `main`.
+
+**Last updated:** 2026-10-31
+###########ARCHIVED############
+
+
 # Chromebook Crostini Repair Guide & Skill Architecture
 
 <!-- BEGIN crostini-guide-nav -->
