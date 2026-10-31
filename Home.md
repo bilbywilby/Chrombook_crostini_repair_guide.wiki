@@ -1,5 +1,18 @@
 # Chromebook Crostini Repair Guide & Skill Architecture
 
+<!-- BEGIN crostini-guide-nav -->
+
+## Guide Sections
+
+* [[Architecture Overview|Architecture-Overview]]
+* [[Command Context & Repair Pipelines|Repair-Pipelines]]
+* [[Diagnostic Tools|Diagnostic-Tools]]
+* [[Test Suite Reference|Test-Suite-Reference]]
+* [[Backup Automation|Backup-Automation]]
+* [[Emergency Recovery|Emergency-Recovery]]
+
+<!-- END crostini-guide-nav -->
+
 Welcome to the official wiki for the **Chromebook Crostini Repair Guide** repository. This documentation provides a comprehensive operational, diagnostic, and architectural manual for troubleshooting, repairing, and hardening Linux (Crostini) environments on ChromeOS.
 
 ---
